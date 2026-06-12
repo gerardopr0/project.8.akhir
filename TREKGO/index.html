@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TREKGO - Top Up Game Termurah</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script src="https://app.sandbox.midtrans.com/snap/snap.js" data-client-key="Mid-client-fw791uSWj6mizJFi"></script>
+</head>
+<body>
+    <!-- Background Animation -->
+    <div class="bg-animation">
+        <div class="circle c1"></div>
+        <div class="circle c2"></div>
+        <div class="circle c3"></div>
+        <div class="circle c4"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">⚡</span>
+                TREKGO
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#" class="nav-link active" data-text="Beranda">Beranda</a></li>
+                <li><a href="#" class="nav-link" data-text="Game">Game</a></li>
+                <li><a href="#" class="nav-link" data-text="Cara Bayar">Cara Bayar</a></li>
+                <li><a href="#" class="nav-link" data-text="Kontak">Kontak</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#" class="btn-login"><i class="fas fa-user"></i> Login</a>
+                <div class="nav-social">
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="pulse-dot"></span>
+                Promo Terbaru: Cashback 5%
+            </div>
+            <h1 class="hero-title">
+                Top Up Game
+                <span class="gradient-text">Termurah & Tercepat</span>
+            </h1>
+            <p class="hero-subtitle">
+                Proses otomatis 24 jam • 100% Aman • Harga termurah di Indonesia
+            </p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="50000">50.000+</span>
+                    <span class="stat-label">Pelanggan</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="7">7</span>
+                    <span class="stat-label">Game</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="100">100</span>
+                    <span class="stat-label">% Rating</span>
+                </div>
+            </div>
+            <div class="hero-actions">
+                <a href="#game-section" class="btn-primary">
+                    <i class="fas fa-gamepad"></i>
+                    Mulai Top Up
+                </a>
+                <a href="#" class="btn-secondary">
+                    <i class="fab fa-whatsapp"></i>
+                    Chat WhatsApp
+                </a>
+            </div>
+            <div class="hero-features">
+                <div class="feature-badge">
+                    <i class="fas fa-bolt"></i>
+                    <span>Instant Process</span>
+                </div>
+                <div class="feature-badge">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>100% Secure</span>
+                </div>
+                <div class="feature-badge">
+                    <i class="fas fa-headset"></i>
+                    <span>24/7 Support</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="floating-card card-1">
+                <i class="fas fa-gem"></i>
+                <span>+999 Diamonds</span>
+            </div>
+            <div class="floating-card card-2">
+                <i class="fas fa-crown"></i>
+                <span>VIP Member</span>
+            </div>
+            <div class="floating-card card-3">
+                <i class="fas fa-fire"></i>
+                <span>Hot Sale</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Game Section -->
+    <section class="game-section" id="game-section">
+        <div class="section-header">
+            <div class="section-title">
+                <span class="section-icon"><i class="fas fa-gamepad"></i></span>
+                <h2>Pilih <span class="gradient-text">Game</span> Favoritmu</h2>
+            </div>
+            <p class="section-desc">Pilih game yang ingin kamu top up dengan harga termurah</p>
+        </div>
+        <div class="game-grid" id="gameGrid">
+            <!-- Games akan di-generate oleh JS -->
+        </div>
+    </section>
+
+    <!-- Form Section -->
+    <section class="form-section" id="orderForm">
+        <div class="form-bg-decoration">
+            <div class="decoration-circle"></div>
+            <div class="decoration-circle"></div>
+        </div>
+        <div class="form-container">
+            <div class="form-header">
+                <div class="form-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                </div>
+                <h3 id="selectedGameTitle">Pilih Game Dulu</h3>
+                <p>Isi data di bawah untuk melanjutkan</p>
+            </div>
+            <div class="form-body">
+                <div class="form-group">
+                    <label>
+                        <i class="fas fa-user"></i>
+                        User ID / Player ID
+                        <span class="required">*</span>
+                    </label>
+                    <input type="text" id="userId" placeholder="Masukkan User ID kamu">
+                    <span class="input-hint">Cek ID di menu profil game kamu</span>
+                </div>
+                <div class="form-group">
+                    <label>
+                        <i class="fas fa-coins"></i>
+                        Pilih Nominal
+                        <span class="required">*</span>
+                    </label>
+                    <div class="nominal-grid" id="nominalOptions">
+                        <p class="placeholder-text">Pilih game terlebih dahulu</p>
+                    </div>
+                </div>
+                <div class="order-summary">
+                    <div class="summary-header">
+                        <i class="fas fa-receipt"></i>
+                        Ringkasan Pesanan
+                    </div>
+                    <div class="summary-content">
+                        <div class="summary-row">
+                            <span class="summary-label">Game</span>
+                            <span class="summary-value" id="summaryGame">-</span>
+                        </div>
+                        <div class="summary-row">
+                            <span class="summary-label">Item</span>
+                            <span class="summary-value" id="summaryItem">-</span>
+                        </div>
+                        <div class="summary-divider"></div>
+                        <div class="summary-row total">
+                            <span class="summary-label">Total Pembayaran</span>
+                            <span class="summary-value price" id="summaryPrice">Rp 0</span>
+                        </div>
+                    </div>
+                    <button id="payButton" class="btn-pay" disabled>
+                        <span class="btn-text">
+                            <i class="fas fa-lock"></i>
+                            Bayar Sekarang
+                        </span>
+                        <span class="btn-loading">
+                            <i class="fas fa-spinner fa-spin"></i>
+                            Memproses...
+                        </span>
+                    </button>
+                </div>
+                <div class="payment-methods-info">
+                    <p><i class="fas fa-credit-card"></i> Tersedia: QRIS, Bank Transfer, OVO, DANA, GoPay, Minimarket</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="section-header">
+            <div class="section-title">
+                <span class="section-icon"><i class="fas fa-star"></i></span>
+                <h2>Mengapa <span class="gradient-text">TREKGO</span>?</h2>
+            </div>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="0">
+                <div class="feature-icon">
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <h4>Proses Instant</h4>
+                <p>Pengisian diamond/coin dilakukan secara otomatis dalam hitungan detik</p>
+                <div class="feature-decoration"></div>
+            </div>
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="feature-icon">
+                    <i class="fas fa-tags"></i>
+                </div>
+                <h4>Harga Termurah</h4>
+                <p>Kami menawarkan harga termurah di Indonesia dengan kualitas terbaik</p>
+                <div class="feature-decoration"></div>
+            </div>
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="feature-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h4>100% Aman</h4>
+                <p>Sistem keamanan terjamin dan sudah dipercaya ribuan pelanggan</p>
+                <div class="feature-decoration"></div>
+            </div>
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="feature-icon">
+                    <i class="fas fa-headset"></i>
+                </div>
+                <h4>Support 24/7</h4>
+                <p>Tim support siap membantu kamu kapan saja via WhatsApp</p>
+                <div class="feature-decoration"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="section-header">
+            <div class="section-title">
+                <span class="section-icon"><i class="fas fa-quote-left"></i></span>
+                <h2>Apa Kata <span class="gradient-text">Pelanggan</span>?</h2>
+            </div>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">" Proses cepat banget! Diamond masuk dalam 30 detik aja. Recommended! "</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">A</div>
+                    <div class="author-info">
+                        <span class="author-name">Andi Pratama</span>
+                        <span class="author-game">Mobile Legends</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">" Harga termurah yang pernah nemu! Udah langganan dari dulu. "</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">S</div>
+                    <div class="author-info">
+                        <span class="author-name">Sarah Putri</span>
+                        <span class="author-game">Free Fire</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">" CS nya ramah dan fast response. Sangat membantu! "</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">B</div>
+                    <div class="author-info">
+                        <span class="author-name">Budi Santoso</span>
+                        <span class="author-game">PUBG Mobile</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-main">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <span class="logo-icon">⚡</span>
+                    TREKGO
+                </a>
+                <p>Layanan top up game terpercaya dengan harga termurah dan proses tercepat di Indonesia.</p>
+                <div class="footer-social">
+                    <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Tautan Cepat</h4>
+                <ul>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Beranda</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Semua Game</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Cara Pembelian</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Cek Status Pesanan</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Hubungi Kami</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Informasi</h4>
+                <ul>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Tentang TREKGO</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Syarat & Ketentuan</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Kebijakan Privasi</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-payments">
+                <h4>Metode Pembayaran</h4>
+                <div class="payment-icons">
+                    <div class="payment-item"><span>QRIS</span></div>
+                    <div class="payment-item"><span>Bank</span></div>
+                    <div class="payment-item"><span>OVO</span></div>
+                    <div class="payment-item"><span>DANA</span></div>
+                    <div class="payment-item"><span>GoPay</span></div>
+                    <div class="payment-item"><span>Minimarket</span></div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 TREKGO. All rights reserved. | Top Up Game Termurah Indonesia</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
